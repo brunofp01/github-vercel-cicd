@@ -24,7 +24,7 @@ Claude Code skill para CI/CD com GitHub Actions + Vercel + Supabase.
 
 ```bash
 # No Claude Code
-/plugin marketplace add brunopereira/github-vercel-cicd
+/plugin marketplace add brunofp01/github-vercel-cicd
 /plugin install github-vercel-cicd@github-vercel-cicd
 ```
 

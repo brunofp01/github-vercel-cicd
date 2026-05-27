@@ -1,0 +1,32 @@
+{
+  "name": "github-vercel-cicd",
+  "id": "github-vercel-cicd",
+  "owner": {
+    "name": "brunofp01"
+  },
+  "metadata": {
+    "description": "CI/CD com GitHub Actions + Vercel + Supabase. Branching strategy, workflows, environments, branch protection, PR templates, semantic versioning.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "github-vercel-cicd",
+      "source": "./",
+      "description": "CI/CD com GitHub Actions + Vercel + Supabase: branching strategy, workflows, environments, branch protection, PR templates, Supabase migrations, semantic versioning.",
+      "version": "1.0.0",
+      "author": {
+        "name": "brunofp01"
+      },
+      "keywords": [
+        "github",
+        "vercel",
+        "supabase",
+        "ci-cd",
+        "github-actions",
+        "pnpm",
+        "migrations"
+      ],
+      "category": "workflow"
+    }
+  ]
+}

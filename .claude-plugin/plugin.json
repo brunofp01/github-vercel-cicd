@@ -1,0 +1,11 @@
+{
+  "name": "github-vercel-cicd",
+  "description": "CI/CD com GitHub Actions + Vercel + Supabase. Branching strategy, workflows, environments, branch protection, PR templates, semantic versioning.",
+  "version": "1.0.0",
+  "author": {
+    "name": "brunopereira"
+  },
+  "license": "MIT",
+  "keywords": ["github", "vercel", "supabase", "ci-cd", "github-actions", "pnpm"],
+  "skills": ["./skills/github-vercel"]
+}
